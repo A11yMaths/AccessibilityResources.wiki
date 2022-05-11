@@ -1,3 +1,4 @@
+The University of Sheffield Guidance is now behind a log in so this is a copy taken in May 2022
 # Mathematics and statistics accessibility
 Find specific advice relating to making mathematical and statistical content accessible to learners, including equation editors, content creation tools (LaTeX, RMarkdown), tools for creating graphs, tables and diagrams, and captions for videos.
 
