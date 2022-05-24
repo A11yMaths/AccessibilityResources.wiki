@@ -5,7 +5,8 @@ An A-Z listing by University of accessible maths resources.
 ## University of Brighton
 * [Global Accessibility Awareness Day 2021 - collated resources](https://blogs.brighton.ac.uk/elearningteam/2021/06/29/global-accessibility-awareness-day-2021-recap/)
 * [What makes an Online Space Inclusive? - blog post crowdsources at a Jisc event](https://blogs.brighton.ac.uk/elearningteam/2021/06/29/global-accessibility-awareness-day-2021-recap/)
-
+## University of Durham
+* [Sam Fearn - pandoc + tex2html](https://github.com/samfearn/tex2html)
 ## University of Central London, UCL
 * [Creating accessible documents with LaTeX](https://www.dropbox.com/s/zrb5v24n2fh7rya/testingaccessibility.pdf?dl=0)
 
