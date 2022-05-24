@@ -10,7 +10,7 @@ An A-Z listing by University of accessible maths resources.
 * [Creating accessible documents with LaTeX](https://www.dropbox.com/s/zrb5v24n2fh7rya/testingaccessibility.pdf?dl=0)
 
 ## Lancaster University
-*[Accessibility checklist for LaTeX documents](https://answers.lancaster.ac.uk/display/ISS/Accessibility+checklist+for+LaTeX+documents)
+* [Accessibility checklist for LaTeX documents](https://answers.lancaster.ac.uk/display/ISS/Accessibility+checklist+for+LaTeX+documents)
 
 ## University of Oxford
 * [The ‘accessibility’ package for tagged PDF documents](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/accessibility/accessibility.pdf)
