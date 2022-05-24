@@ -16,6 +16,7 @@ An A-Z listing by University of accessible maths resources.
 * [The ‘accessibility’ package for tagged PDF documents](http://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/accessibility/accessibility.pdf)
 
 ## University of Sheffield ##
+* [University of Sheffield guidance](https://github.com/A11yMaths/AccessibilityResources/wiki/University-of-Sheffield-Guidance)
 * [Blog post about creating accessible maths notes with LaTeX](https://tuoselevate.blogspot.com/2022/05/creating-accessible-maths-notes-with.html)
 * [Copy of mathematics and statistics accessibility guidance for staff](https://github.com/A11yMaths/AccessibilityResources/wiki/University-of-Sheffield-Guidance)
 ## University of York
