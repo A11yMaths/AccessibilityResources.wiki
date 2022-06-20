@@ -8,8 +8,9 @@ An A-Z listing by University of accessible maths resources.
 * [What makes an Online Space Inclusive? - blog post crowdsources at a Jisc event](https://blogs.brighton.ac.uk/elearningteam/2021/06/29/global-accessibility-awareness-day-2021-recap/)
 ## University of Durham
 * [Sam Fearn - pandoc + tex2html](https://github.com/samfearn/tex2html)
-## University of Central London, UCL
+## University College London, (UCL)
 * [Creating accessible documents with LaTeX](https://www.dropbox.com/s/zrb5v24n2fh7rya/testingaccessibility.pdf?dl=0)
+* [Improving the accessibility of Science, Technology, Engineering, Mathematics and Medicine (STEMM) (https://liveuclac-my.sharepoint.com/:w:/g/personal/ccaebwa_ucl_ac_uk/EWUV_Pn73D9Ktp-IQK8JjG0BIapzhNmRfocEF1VwYkBl6A?e=PGK54u)
 
 ## Lancaster University
 * [Accessibility checklist for LaTeX documents](https://answers.lancaster.ac.uk/display/ISS/Accessibility+checklist+for+LaTeX+documents)
