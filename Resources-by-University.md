@@ -3,6 +3,7 @@ An A-Z listing by University of accessible maths resources.
 * [Mathematics Resources Centre - maths accessibility pages](https://www.bath.ac.uk/projects/mathematics-accessibility/) is the main link and which includes:
   * [Accessible maths - From retrofitting to inclusive design?](https://people.bath.ac.uk/cspehj/slides/AccessibleMathsRetroToInc/#/)
   * [Accessible maths with RMarkdown Guidance](https://teachinghub.bath.ac.uk/accessible-maths-with-rmarkdown-guidance/)
+  * [Accessible figures guidance](https://teachinghub.bath.ac.uk/accessible-figures-guidance/)
 ## University of Brighton
 * [Global Accessibility Awareness Day 2021 - collated resources](https://blogs.brighton.ac.uk/elearningteam/2021/06/29/global-accessibility-awareness-day-2021-recap/)
 * [What makes an Online Space Inclusive? - blog post crowdsources at a Jisc event](https://blogs.brighton.ac.uk/elearningteam/2021/06/29/global-accessibility-awareness-day-2021-recap/)
