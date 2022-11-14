@@ -25,4 +25,5 @@ An A-Z listing by University of accessible maths resources.
 * [Copy of mathematics and statistics accessibility guidance for staff](https://github.com/A11yMaths/AccessibilityResources/wiki/University-of-Sheffield-Guidance)
 ## University of York
 * [Accessible Equations website](https://bit.ly/eaccess-equations2)
+* [An organisational approach to accessible maths](https://xerte.york.ac.uk/play.php?template_id=2036#page2section3)
 * [Blog post about accessible maths, 27 Sep 2021](https://elearningyork.wordpress.com/2021/09/27/accessible-maths/)
