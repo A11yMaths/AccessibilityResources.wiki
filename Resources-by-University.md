@@ -10,7 +10,7 @@ An A-Z listing by University of accessible maths resources.
 ## University of Durham
 * [Sam Fearn - pandoc + tex2html](https://github.com/samfearn/tex2html)
 ## University College London (UCL)
-* [Accessible STEMM introduction and baseline](https://www.makethingsaccessible.com/guides/accessible-stemm-introduction/)
+* [Accessible STEMM introduction and baseline from Make Things Accessible](https://www.makethingsaccessible.com/guides/accessible-stemm-introduction/)
 * [Creating accessible documents with LaTeX](https://www.dropbox.com/s/zrb5v24n2fh7rya/testingaccessibility.pdf?dl=0)
 * [Improving the accessibility of Science, Technology, Engineering, Mathematics and Medicine](https://liveuclac-my.sharepoint.com/:w:/g/personal/ccaebwa_ucl_ac_uk/EWUV_Pn73D9Ktp-IQK8JjG0BIapzhNmRfocEF1VwYkBl6A?e=PGK54u)
 
